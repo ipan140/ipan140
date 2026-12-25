@@ -1,11 +1,11 @@
 <!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=180&section=header&text=Ivano&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Indonesia%20%F0%9F%87%AE%F0%9F%87%A9&descAlignY=58&descSize=18" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=180&section=header&text=Ivano&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Indonesia&descAlignY=58&descSize=18" alt="Header Banner" />
 </div>
 
 <!-- Typing Animation -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Ivano!;Full-Stack+%26+Mobile+Developer+%F0%9F%9A%80;Turning+coffee+into+code+%E2%98%95%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ivano!+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Developer+%F0%9F%9A%80;Turning+coffee+into+code+%E2%98%95%F0%9F%92%BB" alt="Typing SVG" />
 </div>
 
 <br />
@@ -16,10 +16,10 @@
     <td width="65%" valign="top">
       <h3>👨‍💻 About Me</h3>
       <ul>
-        <li>🇮🇩 Based in <b>Indonesia</b></li>
-        <li>💻 Focused on <b>Web, Backend & Mobile Development</b></li>
-        <li>☕ Fuelled by coffee and good music on repeat</li>
-        <li>📫 Open for collaboration, freelance, or tech discussions</li>
+        <li>📍 Based in <b>Indonesia</b></li>
+        <li>💻 Focused on <b>Full-Stack Web & Mobile Development</b></li>
+        <li>☕ Fueled by coffee and good music</li>
+        <li>📫 Open for collaboration, freelance, and tech discussions</li>
       </ul>
     </td>
     <td width="35%" align="center" valign="middle">
@@ -37,11 +37,11 @@
   <p><b>Frontend & Mobile</b></p>
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,html,css,bootstrap,dart,flutter" alt="Frontend & Mobile" />
 
-  <p><b>Backend & Database</b></p>
-  <img src="https://skillicons.dev/icons?i=nodejs,python,go,php,laravel,cs,dotnet,mysql,postgres,firebase" alt="Backend & Database" />
+  <p><b>Backend & Databases</b></p>
+  <img src="https://skillicons.dev/icons?i=nodejs,python,go,php,laravel,cs,dotnet,mysql,postgres,firebase" alt="Backend & Databases" />
 
-  <p><b>DevOps & Tools</b></p>
-  <img src="https://skillicons.dev/icons?i=docker,git,npm,figma" alt="DevOps & Tools" />
+  <p><b>Tools & DevOps</b></p>
+  <img src="https://skillicons.dev/icons?i=docker,git,npm,figma" alt="Tools & DevOps" />
 </div>
 
 <br />

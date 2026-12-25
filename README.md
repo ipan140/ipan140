@@ -1,11 +1,11 @@
 <!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=180&section=header&text=Ivano&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Indonesia&descAlignY=58&descSize=18" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=180&section=header&text=Ivano%20Rossi%20Sugiyanto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Indonesia&descAlignY=58&descSize=18" alt="Header Banner" />
 </div>
 
 <!-- Typing Animation -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ivano!+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Developer+%F0%9F%9A%80;Turning+coffee+into+code+%E2%98%95%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Ivano+Rossi+Sugiyanto!+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Developer+%F0%9F%9A%80;Turning+coffee+into+clean+code+%E2%98%95%F0%9F%92%BB" alt="Typing SVG" />
 </div>
 
 <br />
@@ -17,9 +17,9 @@
       <h3>👨‍💻 About Me</h3>
       <ul>
         <li>📍 Based in <b>Indonesia</b></li>
-        <li>💻 Focused on <b>Full-Stack Web & Mobile Development</b></li>
-        <li>☕ Fueled by coffee and good music</li>
-        <li>📫 Open for collaboration, freelance, and tech discussions</li>
+        <li>💻 Building scalable <b>Full-Stack Web & Mobile</b> applications</li>
+        <li>☕ Turning coffee & good music into clean, reliable code</li>
+        <li>💼 Open to <b>full-time opportunities, freelance projects, and collaborations</b></li>
       </ul>
     </td>
     <td width="35%" align="center" valign="middle">

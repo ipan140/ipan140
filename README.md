@@ -10,41 +10,53 @@
 
 <br />
 
-<!-- About Me (Terminal Style + Floating GIF tanpa garis tabel) -->
-<img align="right" width="175" src="https://i.pinimg.com/originals/09/63/63/096363e6a6a26da7a6be2862e197e691.gif" alt="Coding GIF" />
+<!-- About Me -->
+<table align="center" width="100%">
+  <tr>
+    <td width="65%" valign="top">
+      <h3>👨‍💻 About Me</h3>
+      <ul>
+        <li>🇮🇩 Based in <b>Indonesia</b></li>
+        <li>💻 Focused on <b>Web, Backend & Mobile Development</b></li>
+        <li>☕ Fuelled by coffee and good music on repeat</li>
+        <li>📫 Open for collaboration, freelance, or tech discussions</li>
+      </ul>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img height="140" src="https://i.pinimg.com/originals/09/63/63/096363e6a6a26da7a6be2862e197e691.gif" alt="Coding GIF" />
+    </td>
+  </tr>
+</table>
 
-```ts
-const ivano = {
-  location: "Indonesia 🇮🇩",
-  role: "Full-Stack & Mobile Developer",
-  focus: ["Web Apps", "Backend Systems", "Mobile Dev"],
-  fuel: ["Coffee ☕", "Spotify On Repeat 🎧"],
-  openFor: ["Collaboration", "Freelance", "Tech Discussions"]
-};
-```
+<br />
 
-<br clear="right" />
-
----
-
-<!-- Tech Stack (Symmetrical Grid) -->
+<!-- Tech Stack -->
 <h3 align="center">🛠️ Tech Stack & Tools</h3>
 
 <div align="center">
-  <p>
-    <sub><b>FRONTEND & MOBILE</b></sub><br /><br />
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,html,css,bootstrap,dart,flutter&perline=10" alt="Frontend & Mobile" />
-  </p>
-  <p>
-    <sub><b>BACKEND, DATABASE & TOOLS</b></sub><br /><br />
-    <img src="https://skillicons.dev/icons?i=nodejs,python,go,php,laravel,cs,dotnet,mysql,postgres,firebase,docker,git,npm,figma&perline=7" alt="Backend, Database & Tools" />
-  </p>
+  <p><b>Frontend & Mobile</b></p>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,html,css,bootstrap,dart,flutter" alt="Frontend & Mobile" />
+
+  <p><b>Backend & Database</b></p>
+  <img src="https://skillicons.dev/icons?i=nodejs,python,go,php,laravel,cs,dotnet,mysql,postgres,firebase" alt="Backend & Database" />
+
+  <p><b>DevOps & Tools</b></p>
+  <img src="https://skillicons.dev/icons?i=docker,git,npm,figma" alt="DevOps & Tools" />
 </div>
 
----
+<br />
 
 <!-- Spotify Section -->
 <h3 align="center">🎧 Currently On Repeat</h3>
 <div align="center">
   <a href="https://spotify-recently-played.jeffreyca.workers.dev">
-    <img src="
+    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31cuasddogya7jo5m4vxokt4y2nu&count=5&unique=false" alt="Spotify recently played" />
+  </a>
+</div>
+
+<br />
+
+<!-- Footer Banner -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=100&section=footer" alt="Footer Banner" />
+</div>

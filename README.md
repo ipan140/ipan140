@@ -1,17 +1,17 @@
-<!-- Header Banner (Card Style - Tokyo Night) -->
+<!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:1A1B27,50:24283B,100:414868&height=160&section=header&text=Ivano&fontSize=55&fontColor=7AA2F7&animation=fadeIn&fontAlignY=42&desc=Developer%20%E2%80%A2%20Indonesia&descColor=C0CAF5&descAlignY=66&descSize=16" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=180&section=header&text=Ivano&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Indonesia%20%F0%9F%87%AE%F0%9F%87%A9&descAlignY=58&descSize=18" alt="Header Banner" />
 </div>
 
 <!-- Typing Animation -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=550&lines=Hi%2C+I'm+Ivano+%E2%80%94+welcome+to+my+GitHub!;Full-Stack+%26+Mobile+Developer;Turning+coffee+into+clean+code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Ivano!;Full-Stack+%26+Mobile+Developer+%F0%9F%9A%80;Turning+coffee+into+code+%E2%98%95%F0%9F%92%BB" alt="Typing SVG" />
 </div>
 
 <br />
 
-<!-- About Me (Terminal Style + Floating GIF tanpa border tabel) -->
-<img align="right" width="175" src="https://i.pinimg.com/originals/09/63/63/096363e6a6a26da7a6be2862e197e691.gif" alt="Coding Cat" />
+<!-- About Me (Terminal Style + Floating GIF tanpa garis tabel) -->
+<img align="right" width="175" src="https://i.pinimg.com/originals/09/63/63/096363e6a6a26da7a6be2862e197e691.gif" alt="Coding GIF" />
 
 ```ts
 const ivano = {
@@ -19,5 +19,32 @@ const ivano = {
   role: "Full-Stack & Mobile Developer",
   focus: ["Web Apps", "Backend Systems", "Mobile Dev"],
   fuel: ["Coffee ☕", "Spotify On Repeat 🎧"],
-  openFor: ["Collaboration", "Freelance", "Tech Talk"]
+  openFor: ["Collaboration", "Freelance", "Tech Discussions"]
 };
+```
+
+<br clear="right" />
+
+---
+
+<!-- Tech Stack (Symmetrical Grid) -->
+<h3 align="center">🛠️ Tech Stack & Tools</h3>
+
+<div align="center">
+  <p>
+    <sub><b>FRONTEND & MOBILE</b></sub><br /><br />
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,html,css,bootstrap,dart,flutter&perline=10" alt="Frontend & Mobile" />
+  </p>
+  <p>
+    <sub><b>BACKEND, DATABASE & TOOLS</b></sub><br /><br />
+    <img src="https://skillicons.dev/icons?i=nodejs,python,go,php,laravel,cs,dotnet,mysql,postgres,firebase,docker,git,npm,figma&perline=7" alt="Backend, Database & Tools" />
+  </p>
+</div>
+
+---
+
+<!-- Spotify Section -->
+<h3 align="center">🎧 Currently On Repeat</h3>
+<div align="center">
+  <a href="https://spotify-recently-played.jeffreyca.workers.dev">
+    <img src="

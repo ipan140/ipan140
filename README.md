@@ -46,48 +46,11 @@
 
 <br />
 
-<!-- GitHub Stats (Ganti USERNAME_KAMU dengan username GitHub-mu) -->
-<h3 align="center">📊 GitHub Activity</h3>
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_KAMU&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
-
-<br />
-
 <!-- Spotify Section -->
 <h3 align="center">🎧 Currently On Repeat</h3>
 <div align="center">
   <a href="https://spotify-recently-played.jeffreyca.workers.dev">
     <img src="https://spotify-recently-played-readme.vercel.app/api?user=31cuasddogya7jo5m4vxokt4y2nu&count=5&unique=false" alt="Spotify recently played" />
-  </a>
-</div>
-
-<br />
-
-<!-- Social Links (Ganti # dengan link profilmu) -->
-<h3 align="center">🌐 Connect With Me</h3>
-<div align="center">
-  <a href="https://linkedin.com/in/USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:EMAIL_KAMU@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://instagram.com/USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://youtube.com/@USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-  <a href="https://discord.com/users/USER_ID" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://wa.me/628XXXXXXXXXX" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-  <a href="https://x.com/USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
 </div>
 

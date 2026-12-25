@@ -31,7 +31,7 @@
 <br />
 
 <!-- Tech Stack -->
-<h3 align="center">🛠️ Tech Stack & Tools</h3>
+<!-- <h3 align="center">🛠️ Tech Stack & Tools</h3>
 
 <div align="center">
   <p><b>Frontend & Mobile</b></p>
@@ -44,7 +44,7 @@
   <img src="https://skillicons.dev/icons?i=docker,git,npm,figma" alt="Tools & DevOps" />
 </div>
 
-<br />
+<br /> -->
 
 <!-- Spotify Section -->
 <h3 align="center">🎧 Currently On Repeat</h3>
